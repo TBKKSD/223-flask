@@ -1,6 +1,15 @@
 <html>
     <body>
-        <h1>Hello!!</h1>
-        HI
-    </body>
+        <h1>Hello!! </h1>
+        <p>
+            Hi {{name}} !!
+            This time is {{time}}. This is recent news.
+        
+            <ul>
+                {% for item in news_items %}
+                    <li><a href="/new/{{item.id}}/" >{{item.title}}</a> </li>
+                {% endfor %}
+            </ul>
+        </p>
+        </body>
 </html>
